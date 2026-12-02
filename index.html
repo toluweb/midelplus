@@ -3,209 +3,315 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Midelplus</title>
+    <title>Our Work</title>
     <script src="https://cdn.tailwindcss.com"></script>
   </head>
-  <body class="bg-white">
+  <body class="bg-white text-black overflow-x-hidden antialiased">
     <!-- NAVBAR -->
-  <nav
-      class="bg-white text-black px-6 py-4 flex justify-between items-center sticky top-0 z-50 rounded-b-lg shadow-md"
+    <nav
+      class="bg-white px-4 sm:px-6 py-3 flex flex-col sm:flex-row justify-between items-center gap-3 sticky top-0 z-50 shadow-md"
     >
-    <!-- LOGO -->
-     <a href="index.html" class="flex items-center gap1.5">
-      <img src="mdlogo.jpg.jpg" class="w-40 h-20 rounded-full object-cover" alt="Midelplus Logo">
-     </a>
+      <!-- LOGO -->
+      <a href="/index.html" class="shrink-0">
+        <img
+          src="mdlogo.jpg.jpg"
+          class="w-28 h-12 sm:w-36 sm:h-16 rounded-full object-cover"
+          alt="Midelplus logo"
+        />
+      </a>
+
+      <!-- LINKS -->
       <div
-        class="flex flex-wrap justify-center gap-4 md:gap-8 font-medium text-sm md:text-base mt-3"
+        class="flex flex-wrap justify-center gap-x-4 gap-y-2 sm:gap-5 md:gap-6 font-medium text-xs sm:text-sm md:text-base"
       >
-        <a href="/index.html" class="text-yellow-400">Home</a>
-        <a href="/services.html" class="hover text-yellow-400">Services</a>
-        <a href="/about.html" class="hover text-yellow-400">About Us</a>
-        <a href="/work.html" class="hover text-yellow-400">Our Works</a>
-        <a href="#contact" class="hover text-yellow-400">Contact Us</a>
+        <a
+          href="/index.html"
+          class="text-yellow-500 hover:text-yellow-600 transition-colors"
+          >Home</a
+        >
+        <a
+          href="/services.html"
+          class="text-yellow-500 hover:text-yellow-600 transition-colors"
+          >Services</a
+        >
+        <a
+          href="/about.html"
+          class="text-yellow-500 hover:text-yellow-600 transition-colors"
+          >About Us</a
+        >
+        <a href="/work.html" class="text-yellow-500 font-semibold">Our Works</a>
+        <a
+          href="/contact.html"
+          class="text-yellow-500 hover:text-yellow-600 transition-colors"
+          >Contact Us</a
+        >
       </div>
     </nav>
+
     <!-- HERO -->
-    <section class="bg-black text-white text-center px-6 py-20">
+    <section
+      class="bg-black text-white text-center px-4 sm:px-6 py-14 sm:py-20 lg:py-24"
+    >
       <p
-        class="bg-yellow text-black font-bold inline-block px-4 py-2 rounded-full text-sm"
+        class="bg-yellow-400 text-black font-bold inline-block px-3.5 py-1.5 sm:px-4 sm:py-2 rounded-full text-xs sm:text-sm tracking-wide"
       >
-        BRANDING . DESIGNING. SIGNAGES
+        BRANDING . DESIGNING . SIGNAGES
       </p>
-      <h1 class="text-4xl md:text-6xl font-white mt-6 leading-tight">
-        We Make Brands<br />People
-        <span class="text-yellow-400">Remember.</span>
+      <h1
+        class="text-3xl sm:text-5xl lg:text-6xl font-black mt-6 leading-tight"
+      >
+        We Make Brands<br />
+        People <span class="text-yellow-400">Remember.</span>
       </h1>
-      <p class="text-gray-300 mt-4 max-w-xl mx-auto">
+      <p
+        class="text-gray-300 mt-4 max-w-xl mx-auto text-sm sm:text-base leading-relaxed"
+      >
         MidelPlus is a place for everything - Logo, Shop Signboard, Billboards.
         We design, we print, and we install.
       </p>
-      <div class="mt-8 flex flex-wrap justify-center gap-4">
+      <div
+        class="mt-8 flex flex-col sm:flex-row items-center justify-center gap-3 sm:gap-4"
+      >
         <a
-          href="https://wa.me/+234 803 319 7677?text=Hello%20Midelplus!%20i%20want%20to"
-          class="bg-yellow-400 px-7 py-3 rounded-full font-bold"
+          href="https://wa.me/2348033197677?text=Hello%20Midelplus!%20I%20want%20to%20get%20a%20quote"
+          class="w-full sm:w-auto bg-yellow-400 text-black hover:bg-yellow-300 transition px-7 py-3 rounded-full font-bold text-sm sm:text-base"
           >Get a Quote</a
         >
         <a
-          href="#works"
-          class="border border-white px-7 py-3 tounded-full font-bold"
+          href="#works-preview"
+          class="w-full sm:w-auto border border-white text-white hover:bg-white hover:text-black transition px-7 py-3 rounded-full font-bold text-sm sm:text-base"
         >
-          See OUR Works</a
-        >
+          See Our Works
+        </a>
       </div>
     </section>
+
     <!-- STATS -->
-    <section class="bg-yellow-400 text-black py-14 px-6">
+    <section class="bg-yellow-400 text-black py-10 sm:py-14 px-4 sm:px-6">
       <div
-        class="max-w-5xl mx-auto flex flex-wrap justify-center gap-10 text-center font-black"
+        class="max-w-5xl mx-auto grid grid-cols-2 md:grid-cols-4 gap-6 sm:gap-10 text-center font-black"
       >
         <div>
-          <p class="text-3xl">1,000+</p>
-          <p class="text-xs mt-1">Happy Clients</p>
+          <p class="text-2xl sm:text-3xl lg:text-4xl">1,000+</p>
+          <p class="text-xs sm:text-sm font-bold mt-1">Happy Clients</p>
         </div>
         <div>
-          <p class="text-3xl">500+</p>
-          <p class="text-xs mt-1">Designs Done</p>
+          <p class="text-2xl sm:text-3xl lg:text-4xl">500+</p>
+          <p class="text-xs sm:text-sm font-bold mt-1">Designs Done</p>
         </div>
         <div>
-          <p class="text-3xl">500+</p>
-          <p class="text-xs mt-1">Signboards Installed</p>
+          <p class="text-2xl sm:text-3xl lg:text-4xl">500+</p>
+          <p class="text-xs sm:text-sm font-bold mt-1">Signboards Installed</p>
         </div>
         <div>
-          <p class="text-3xl">24hrs</p>
-          <p class="text-xs mt-1">Fast Delivery</p>
+          <p class="text-2xl sm:text-3xl lg:text-4xl">24hrs</p>
+          <p class="text-xs sm:text-sm font-bold mt-1">Fast Delivery</p>
         </div>
       </div>
     </section>
-      <!-- CARD 1 -->
-    <section id="services" class="py-14 px-6 max-w-6xl mx-auto">
-      <h2 class="text-3xl font-black text-center">What We Do</h2>
-      <p class="text-gray-500 text-center mt-2">
+
+    <!-- WHAT WE DO -->
+    <section
+      id="services"
+      class="py-14 sm:py-20 px-4 sm:px-6 max-w-6xl mx-auto"
+    >
+      <h2 class="text-2xl sm:text-3xl lg:text-4xl font-black text-center">
+        What We Do
+      </h2>
+      <p
+        class="text-gray-600 text-center mt-2 text-sm sm:text-base max-w-2xl mx-auto"
+      >
         Everything your business needs to look big and professional.
       </p>
 
-      <div class="flex flex-wrap justify-center gap-6 mt-8">
-        <div class="bg-gray-100 p-6 rounded-3xl w-[320px]">
-          <p class="text-4xl"></p>
-          <h3 class="font-black text-xl mt-3">Branding</h3>
-          <p class="text-gray-600 mt-2">
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mt-8 sm:mt-10">
+        <div class="bg-gray-100 p-6 sm:p-7 rounded-3xl">
+          <h3 class="font-black text-xl">Branding</h3>
+          <p class="text-gray-600 mt-2 text-sm sm:text-base leading-relaxed">
             Logo, Business Card, Letterhead, Brand Colours - complete identity
-            for your business
+            for your business.
           </p>
         </div>
-        <div class="bg-black text-white p-6 rounded-3xl w-[320px]">
-          <p class="text-4xl"></p>
-          <h3 class="font-black text-xl mt-3">Designing</h3>
-          <p class="text-gray-600 mt-2">
+        <div class="bg-black text-white p-6 sm:p-7 rounded-3xl">
+          <h3 class="font-black text-xl">Designing</h3>
+          <p class="text-gray-300 mt-2 text-sm sm:text-base leading-relaxed">
             Poster, Banner, Social Media Design, Menu, Wedding IV - sharp
             designs you can sell.
           </p>
         </div>
-        <div class="bg-gray-100 p-6 rounded-3xl w-[320px]">
-          <p class="text-4xl"></p>
-          <h3 class="font-black text-xl mt-3">Signages</h3>
-          <p class="text-gray-600 mt-2">
+        <div class="bg-gray-100 p-6 sm:p-7 rounded-3xl">
+          <h3 class="font-black text-xl">Signages</h3>
+          <p class="text-gray-600 mt-2 text-sm sm:text-base leading-relaxed">
             Shop Signboard, Billboard, Roll-up Banner, Stickers, 3D Letters - We
             print and install.
           </p>
         </div>
       </div>
     </section>
-  </section>
 
     <!-- WHY US -->
-  <section class="bg-yellow-400 py-20 px-6 md:py-24 text-center">
-    <h2 class="text-3xl font-black">Why Choose Midel<span class="text-white">plus</span></h2>
-    <div class="flex flex-wrap justify-center gap-4 mt-8 font-bold">
-      <p class="bg-black text-white px-5 py-3 rounded-full">Fast Delivery</p>
-      <p class="bg-black text-white px-5 py-3 rounded-full">Affordable Price</p>
-      <p class="bg-black text-white px-5 py-3 rounded-full">Quality Work</p>
-      <p class="bg-black text-white px-5 py-3 rounded-full">We Install Anywhere</p>
-    </div>
-  </section>
+    <section
+      class="bg-yellow-400 py-14 sm:py-20 lg:py-24 px-4 sm:px-6 text-center"
+    >
+      <h2 class="text-2xl sm:text-3xl lg:text-4xl font-black">
+        Why Choose Midel<span class="text-white">plus</span>
+      </h2>
+      <div
+        class="flex flex-wrap justify-center gap-3 sm:gap-4 mt-8 font-bold text-xs sm:text-sm md:text-base max-w-4xl mx-auto"
+      >
+        <span
+          class="bg-black text-white px-4 py-2.5 sm:px-5 sm:py-3 rounded-full"
+          >Fast Delivery</span
+        >
+        <span
+          class="bg-black text-white px-4 py-2.5 sm:px-5 sm:py-3 rounded-full"
+          >Affordable Price</span
+        >
+        <span
+          class="bg-black text-white px-4 py-2.5 sm:px-5 sm:py-3 rounded-full"
+          >Quality Work</span
+        >
+        <span
+          class="bg-black text-white px-4 py-2.5 sm:px-5 sm:py-3 rounded-full"
+          >We Install Anywhere</span
+        >
+      </div>
+    </section>
 
-  <!-- OUR WORKS -->
-   <section id="works" class="py-10 px-6 rounded-full max-w-5xl mx-auto text-center">
-    <div class="max-w-6xl mx-auto">
-      <h2 class="text-3xl md:text-4xl font-black text-center">Our<span class="text-yellow-400">Works</span></h2>
-      <p class="text-black text-center mt-2">Display of some works.</p>
-    </div>
+    <!-- OUR WORKS -->
+    <section id="works-preview" class="py-14 sm:py-20 px-4 sm:px-6 lg:px-10">
+      <div class="text-center mb-8 sm:mb-10">
+        <h2 class="text-2xl sm:text-3xl lg:text-4xl font-black">
+          Our <span class="text-yellow-400">Works</span>
+        </h2>
+        <p class="text-gray-600 mt-2 text-sm sm:text-base">Some of our works</p>
+      </div>
 
-    <!-- CARD 1 -->
-     <div class="bg-white rounded-2xl overflow-hidden shadow-md">
-      <img src="">
-      <div class="p-4">
-      </div>
-     </div>
-    <!-- CARD 2 -->
-      <div class="bg-white rounded-2xl overflow-hidden shadow-md">
-      <img src="">
-      <div class="p-4">
-      </div>
-     </div>
-    <!-- CARD 3 -->
-      <div class="bg-white rounded-2xl overflow-hidden shadow-md">
-      <img src="">
-      <div class="p-4">
-      </div>
-     </div>
-    <!-- CARD 4 -->
-      <div class="bg-white rounded-2xl overflow-hidden shadow-md">
-      <img src="">
-      <div class="p-4">
-      </div>
-     </div>
-    <!-- CARD 5 -->
-      <div class="bg-white rounded-2xl overflow-hidden shadow-md">
-      <img src="">
-      <div class="p-4">
-      </div>
-     </div>
-    <!-- CARD 6 -->
-      <div class="bg-white rounded-2xl overflow-hidden shadow-md">
-      <img src="">
-      <div class="p-4">
-      </div>
-     </div>
-     <!-- CARD 7 -->
-       <div class="bg-white rounded-2xl overflow-hidden shadow-md">
-      <img src="">
-      <div class="p-4">
-      </div>
-     </div>
-     <!-- CARD 8 -->
-       <div class="bg-white rounded-2xl overflow-hidden shadow-md">
-      <img src="">
-      <div class="p-4">
-      </div>
-     </div>
-     <!-- CARD 9 -->
-       <div class="bg-white rounded-2xl overflow-hidden shadow-md">
-      <img src="">
-      <div class="p-4">
-      </div>
-     </div>
-   </section>
+      <div
+        class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5 sm:gap-6 max-w-6xl mx-auto"
+      >
+        <div
+          class="group bg-white rounded-xl shadow overflow-hidden transition duration-300 hover:-translate-y-1.5 hover:shadow-xl"
+        >
+          <div class="overflow-hidden">
+            <img
+              src="001.jpg.jpg"
+              class="w-full h-48 sm:h-56 object-cover transition duration-500 group-hover:scale-110"
+              alt="Voitis Craft Bag"
+            />
+          </div>
+          <div class="p-4">
+            <h3 class="font-bold group-hover:text-yellow-500 transition-colors">
+              Voitis
+            </h3>
+            <p class="text-gray-600 text-sm">Craft Bag</p>
+          </div>
+        </div>
 
-  
+        <div
+          class="group bg-white rounded-xl shadow overflow-hidden transition duration-300 hover:-translate-y-1.5 hover:shadow-xl"
+        >
+          <div class="overflow-hidden">
+            <img
+              src="002.jpg.jpg"
+              class="w-full h-48 sm:h-56 object-cover transition duration-500 group-hover:scale-110"
+              alt="The Stallion Logo"
+            />
+          </div>
+          <div class="p-4">
+            <h3 class="font-bold group-hover:text-yellow-500 transition-colors">
+              The Stallion
+            </h3>
+            <p class="text-gray-600 text-sm">Logo</p>
+          </div>
+        </div>
 
-   <!-- FOOTER -->
-  <footer class="bg-black text-white">
-    <div class="max-w-6xl mx-auto mx-8 my-10 grid grid-cols-1 md:grid-cols-3 gap-8 text-center md:text-left">
-      <div>
-         <img src="mdlogo.jpg.jpg" class="w-50 h-20 rounded-full object-cover" alt="Midelplus Logo">
-        <p class="text-gray-400 mt-3">Branding, Designing & Signages — We make your business look big.</p>
+        <div
+          class="group bg-white rounded-xl shadow overflow-hidden transition duration-300 hover:-translate-y-1.5 hover:shadow-xl"
+        >
+          <div class="overflow-hidden">
+            <img
+              src="003.jpg.JPG"
+              class="w-full h-48 sm:h-56 object-cover transition duration-500 group-hover:scale-110"
+              alt="Lake Greenfield Logo"
+            />
+          </div>
+          <div class="p-4">
+            <h3 class="font-bold group-hover:text-yellow-500 transition-colors">
+              Lake Greenfield
+            </h3>
+            <p class="text-gray-600 text-sm">Logo</p>
+          </div>
+        </div>
+
+        <div
+          class="group bg-white rounded-xl shadow overflow-hidden transition duration-300 hover:-translate-y-1.5 hover:shadow-xl"
+        >
+          <div class="overflow-hidden">
+            <img
+              src="004.jpg.JPG"
+              class="w-full h-48 sm:h-56 object-cover transition duration-500 group-hover:scale-110"
+              alt="Clothes Branding"
+            />
+          </div>
+          <div class="p-4">
+            <h3 class="font-bold group-hover:text-yellow-500 transition-colors">
+              Clothes
+            </h3>
+            <p class="text-gray-600 text-sm">Branding</p>
+          </div>
+        </div>
       </div>
-      <div>
-        <h3 class="font-black text-lg">Services</h3>
-        <p class="text-gray-300 mt-3">Logo & Branding<br>Flyer & Poster Design<br>Shop Signboard & Billboard<br>Stickers & Banners</p>
+
+      <div class="text-center mt-10">
+        <a
+          href="work.html"
+          class="inline-block bg-yellow-400 text-black hover:bg-yellow-300 transition px-7 py-3 rounded-full font-bold text-sm sm:text-base"
+          >See More</a
+        >
       </div>
-      <div>
-        <h3 class="font-black text-lg">Contact</h3>
-        <p class="text-gray-300 mt-3">📱 +234 803 319 7677<br>📧 midelplus@gmail.com<br>📍 SF1, Anafara Plaza, Gwrimpa Abuja, Nigeria</p>
+    </section>
+
+    <!-- FOOTER -->
+    <footer id="contact" class="bg-black text-white pt-12 pb-6 px-4 sm:px-6">
+      <div
+        class="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-8 text-center md:text-left"
+      >
+        <div>
+          <img
+            src="mdlogo.jpg.jpg"
+            class="w-32 h-16 rounded-full object-cover mx-auto md:mx-0"
+            alt="Midelplus Logo"
+          />
+          <p class="text-gray-400 mt-3 text-sm sm:text-base">
+            Branding, Designing &amp; Signages — We make your business look big.
+          </p>
+        </div>
+        <div>
+          <h3 class="font-black text-lg">Services</h3>
+          <p class="text-gray-300 mt-3 text-sm sm:text-base leading-relaxed">
+            Logo &amp; Branding<br />
+            Flyer &amp; Poster Design<br />
+            Shop Signboard &amp; Billboard<br />
+            Stickers &amp; Banners
+          </p>
+        </div>
+        <div>
+          <h3 class="font-black text-lg">Contact</h3>
+          <p
+            class="text-gray-300 mt-3 text-sm sm:text-base leading-relaxed break-words"
+          >
+            📱 +234 803 319 7677<br />
+            📧 midelplus@gmail.com<br />
+            📍 SF1, Anafara Plaza, Gwrimpa Abuja, Nigeria
+          </p>
+        </div>
       </div>
-    </div>
-    <div class="border-t border-gray-800 my-5 text-center text-sm text-gray-400 font-bold">© 2026 Midelplus - All Rights Reserved</div>
-  </footer>
+      <div
+        class="border-t border-gray-800 mt-10 pt-5 text-center text-xs sm:text-sm text-gray-400 font-bold"
+      >
+        © 2026 Midelplus - All Rights Reserved
+      </div>
+    </footer>
   </body>
 </html>
