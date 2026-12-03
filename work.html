@@ -8,43 +8,111 @@
   </head>
   <body class="bg-white text-black overflow-x-hidden antialiased">
     <!-- NAVBAR -->
-    <nav
-      class="bg-white px-4 sm:px-6 py-3 flex flex-col sm:flex-row justify-between items-center gap-3 sticky top-0 z-50 shadow-md"
-    >
-      <!-- LOGO -->
-      <a href="/index.html" class="shrink-0">
-        <img
-          src="mdlogo.jpg.jpg"
-          class="w-28 h-12 sm:w-36 sm:h-16 rounded-full object-cover"
-          alt="Midelplus logo"
-        />
-      </a>
+    <nav class="bg-white px-4 sm:px-6 py-3 sticky top-0 z-50 shadow-md">
+      <div class="max-w-6xl mx-auto flex justify-between items-center gap-4">
+        <!-- LOGO -->
+        <a href="/index.html" class="shrink-0">
+          <img
+            src="mdlogo.jpg.jpg"
+            class="w-28 h-12 sm:w-36 sm:h-16 rounded-full object-cover"
+            alt="Midelplus logo"
+          />
+        </a>
 
-      <!-- LINKS -->
-      <div
-        class="flex flex-wrap justify-center gap-x-4 gap-y-2 sm:gap-5 md:gap-6 font-medium text-xs sm:text-sm md:text-base"
-      >
-        <a
-          href="/index.html"
-          class="text-yellow-500 hover:text-yellow-600 transition-colors"
-          >Home</a
-        >
-        <a
-          href="/services.html"
-          class="text-yellow-500 hover:text-yellow-600 transition-colors"
-          >Services</a
-        >
-        <a
-          href="/about.html"
-          class="text-yellow-500 hover:text-yellow-600 transition-colors"
-          >About Us</a
-        >
-        <a href="/work.html" class="text-yellow-500 font-semibold">Our Works</a>
-        <a
-          href="/contact.html"
-          class="text-yellow-500 hover:text-yellow-600 transition-colors"
-          >Contact Us</a
-        >
+        <!-- DESKTOP LINKS (lg and up) -->
+        <div class="hidden lg:flex items-center gap-6 font-medium text-base">
+          <a
+            href="/index.html"
+            class="text-yellow-500 hover:text-yellow-600 transition-colors"
+            >Home</a
+          >
+          <a
+            href="/services.html"
+            class="text-yellow-500 hover:text-yellow-600 transition-colors"
+            >Services</a
+          >
+          <a
+            href="/about.html"
+            class="text-yellow-500 hover:text-yellow-600 transition-colors"
+            >About Us</a
+          >
+          <a href="/work.html" class="text-yellow-500 font-semibold"
+            >Our Works</a
+          >
+          <a
+            href="/contact.html"
+            class="text-yellow-500 hover:text-yellow-600 transition-colors"
+            >Contact Us</a
+          >
+        </div>
+
+        <!-- MOBILE & TABLET MENU (below lg, zero JS) -->
+        <details class="group lg:hidden relative">
+          <summary
+            class="list-none cursor-pointer inline-flex items-center gap-2 px-3.5 py-2 rounded-lg border border-gray-200 text-black font-semibold text-sm hover:bg-gray-50 transition select-none"
+          >
+            <span class="group-open:hidden">Menu</span>
+            <span class="hidden group-open:inline">Close</span>
+            <svg
+              class="w-5 h-5 group-open:hidden"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              viewBox="0 0 24 24"
+              aria-hidden="true"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                d="M4 6h16M4 12h16M4 18h16"
+              />
+            </svg>
+            <svg
+              class="w-5 h-5 hidden group-open:block"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              viewBox="0 0 24 24"
+              aria-hidden="true"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                d="M6 18L18 6M6 6l12 12"
+              />
+            </svg>
+          </summary>
+
+          <div
+            class="fixed left-0 right-0 top-[64px] sm:top-[80px] bg-white px-4 sm:px-6 py-3 border-t border-gray-100 shadow-md flex flex-col gap-1 font-medium text-sm sm:text-base z-40"
+          >
+            <a
+              href="/index.html"
+              class="px-3 py-2.5 rounded-lg text-yellow-500 hover:bg-yellow-50 hover:text-yellow-600 transition"
+              >Home</a
+            >
+            <a
+              href="/services.html"
+              class="px-3 py-2.5 rounded-lg text-yellow-500 hover:bg-yellow-50 hover:text-yellow-600 transition"
+              >Services</a
+            >
+            <a
+              href="/about.html"
+              class="px-3 py-2.5 rounded-lg text-yellow-500 hover:bg-yellow-50 hover:text-yellow-600 transition"
+              >About Us</a
+            >
+            <a
+              href="/work.html"
+              class="px-3 py-2.5 rounded-lg text-yellow-500 font-semibold bg-yellow-50"
+              >Our Works</a
+            >
+            <a
+              href="/contact.html"
+              class="px-3 py-2.5 rounded-lg text-yellow-500 hover:bg-yellow-50 hover:text-yellow-600 transition"
+              >Contact Us</a
+            >
+          </div>
+        </details>
       </div>
     </nav>
 
@@ -160,5 +228,46 @@
         </div>
       </div>
     </section>
+
+    <footer id="contact" class="bg-black text-white pt-12 pb-6 px-4 sm:px-6">
+      <div
+        class="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-8 text-center md:text-left"
+      >
+        <div>
+          <img
+            src="mdlogo.jpg.jpg"
+            class="w-32 h-16 rounded-full object-cover mx-auto md:mx-0"
+            alt="Midelplus Logo"
+          />
+          <p class="text-gray-400 mt-3 text-sm sm:text-base">
+            Branding, Designing &amp; Signages — We make your business look big.
+          </p>
+        </div>
+        <div>
+          <h3 class="font-black text-lg">Services</h3>
+          <p class="text-gray-300 mt-3 text-sm sm:text-base leading-relaxed">
+            Logo &amp; Branding<br />
+            Flyer &amp; Poster Design<br />
+            Shop Signboard &amp; Billboard<br />
+            Stickers &amp; Banners
+          </p>
+        </div>
+        <div>
+          <h3 class="font-black text-lg">Contact</h3>
+          <p
+            class="text-gray-300 mt-3 text-sm sm:text-base leading-relaxed break-words"
+          >
+            📱 +234 803 319 7677<br />
+            📧 midelplus@gmail.com<br />
+            📍 SF1, Anafara Plaza, Gwrimpa Abuja, Nigeria
+          </p>
+        </div>
+      </div>
+      <div
+        class="border-t border-gray-800 mt-10 pt-5 text-center text-xs sm:text-sm text-gray-400 font-bold"
+      >
+        © 2026 Midelplus - All Rights Reserved
+      </div>
+    </footer>
   </body>
 </html>
