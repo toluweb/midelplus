@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Midelplus</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+  </head>
+  <body class="bg-white text-black overflow-x-hidden antialiased">
+    <!-- NAVBAR -->
+    <nav class="bg-white px-4 sm:px-6 py-3 sticky top-0 z-50 shadow-md">
+      <div class="max-w-6xl mx-auto flex justify-between items-center gap-4">
+        <!-- LOGO -->
+        <a href="/index.html" class="shrink-0">
+          <img
+            src="mdlogo.jpg.jpg"
+            class="w-28 h-12 sm:w-36 sm:h-16 rounded-full object-cover"
+            alt="Midelplus logo"
+          />
+        </a>
+
+        <!-- DESKTOP LINKS (lg and up) -->
+        <div class="hidden lg:flex items-center gap-6 font-medium text-base">
+          <a
+            href="/index.html"
+            class="text-yellow-500 hover:text-yellow-600 transition-colors"
+            >Home</a
+          >
+          <a
+            href="/services.html"
+            class="text-yellow-500 hover:text-yellow-600 transition-colors"
+            >Services</a
+          >
+          <a
+            href="/about.html"
+            class="text-yellow-500 hover:text-yellow-600 transition-colors"
+            >About Us</a
+          >
+          <a
+            href="/work.html"
+            class="text-yellow-600 hover:text-yellow-600 transition-colors"
+            >Our Works</a
+          >
+          <a
+            href="/contact.html"
+            class="text-yellow-500 hover:text-yellow-600 transition-colors"
+            >Contact Us</a
+          >
+        </div>
+
+        <!-- MOBILE & TABLET MENU (below lg, zero JS) -->
+        <details class="group lg:hidden relative">
+          <summary
+            class="list-none cursor-pointer inline-flex items-center gap-2 px-3.5 py-2 rounded-lg border border-gray-200 text-black font-semibold text-sm hover:bg-gray-50 transition select-none"
+          >
+            <span class="group-open:hidden">Menu</span>
+            <span class="hidden group-open:inline">Close</span>
+            <svg
+              class="w-5 h-5 group-open:hidden"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              viewBox="0 0 24 24"
+              aria-hidden="true"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                d="M4 6h16M4 12h16M4 18h16"
+              />
+            </svg>
+            <svg
+              class="w-5 h-5 hidden group-open:block"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              viewBox="0 0 24 24"
+              aria-hidden="true"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                d="M6 18L18 6M6 6l12 12"
+              />
+            </svg>
+          </summary>
+
+          <div
+            class="fixed left-0 right-0 top-[64px] sm:top-[80px] bg-white px-4 sm:px-6 py-3 border-t border-gray-100 shadow-md flex flex-col gap-1 font-medium text-sm sm:text-base z-40"
+          >
+            <a
+              href="/index.html"
+              class="px-3 py-2.5 rounded-lg text-yellow-500 hover:bg-yellow-50 hover:text-yellow-600 transition"
+              >Home</a
+            >
+            <a
+              href="/services.html"
+              class="px-3 py-2.5 rounded-lg text-yellow-500 hover:bg-yellow-50 hover:text-yellow-600 transition"
+              >Services</a
+            >
+            <a
+              href="/about.html"
+              class="px-3 py-2.5 rounded-lg text-yellow-500 hover:bg-yellow-50 hover:text-yellow-600 transition"
+              >About Us</a
+            >
+            <a
+              href="/work.html"
+              class="px-3 py-2.5 rounded-lg text-yellow-500 hover:bg-yellow-50 hover:text-yellow-600 transition"
+              >Our Works</a
+            >
+            <a
+              href="/contact.html"
+              class="px-3 py-2.5 rounded-lg text-yellow-500 hover:bg-yellow-50 hover:text-yellow-600 transition"
+              >Contact Us</a
+            >
+          </div>
+        </details>
+      </div>
+    </nav>
+
+    <!-- HERO -->
+    <section
+      class="bg-black text-white text-center px-4 sm:px-6 py-14 sm:py-20 lg:py-24"
+    >
+      <p
+        class="bg-yellow-400 text-black font-bold inline-block px-3.5 py-1.5 sm:px-4 sm:py-2 rounded-full text-xs sm:text-sm tracking-wide"
+      >
+        Contact Us
+      </p>
+      <h1
+        class="text-3xl sm:text-5xl lg:text-6xl font-black mt-6 leading-tight"
+      >
+        Let's make your<br />business<span class="text-yellow-400"
+          >Look Big.</span
+        >
+      </h1>
+      <p
+        class="text-gray-300 mt-4 max-w-xl mx-auto text-sm sm:text-base leading-relaxed"
+      >
+        Chat Us, Call Us, or Visit our Office we reply fast.
+      </p>
+      <a
+        href="https://wa.me/2348033197677?text=Hello%20Midelplus!%20I%20want%20to%20make%20an%20enquiry"
+        class="inline-block mt-7 bg-yellow-400 text-black px-7 py-3.5 rounded-full font-bold text-sm hover:bg-yellow-300 transition"
+        >Chat on WhatsApp</a
+      >
+    </section>
+  </body>
+</html>
