@@ -120,21 +120,21 @@
 
     <!-- HERO -->
     <section
-      class="bg-black text-white text-center px-4 sm:px-6 py-14 sm:py-20 lg:py-24"
+      class="bg-black text-white text-center px-4 sm:px-6 py-12 sm:py-20"
     >
       <p
-        class="bg-yellow-400 text-black font-bold inline-block px-3.5 py-1.5 sm:px-4 sm:py-2 rounded-full text-xs sm:text-sm tracking-wide"
+        class="bg-yellow-400 text-black font-bold inline-block px-4 py-2 rounded-full text-xs sm:text-sm tracking-wide"
       >
         Contact Us
       </p>
       <h1
-        class="text-3xl sm:text-5xl lg:text-6xl font-black mt-6 leading-tight"
+        class="text-3xl sm:text-5xl lg:text-6xl font-black mt-6 leading-tight text-white"
       >
         Let's make your <br />
         business<span class="text-yellow-400"> Look Big.</span>
       </h1>
       <p
-        class="text-gray-300 mt-4 max-w-xl mx-auto text-sm sm:text-base leading-relaxed"
+        class="text-white mt-4 max-w-xl mx-auto text-sm sm:text-base leading-relaxed"
       >
         Chat Us, Call Us, or Visit our Office we reply fast.
       </p>
@@ -145,45 +145,150 @@
       >
     </section>
 
-    <section class="py-8 px-4 md:px-6 sm:py-10 bg-white">
+    <section class="py-6 sm:py-10 px-4 md:px-6 bg-white">
+      <!-- PHONE: small card, short height | SYSTEM: big full card -->
       <div
-        class="max-w-5xl mx-auto bg-white rounded-3xl shadow-[0_10px_30px_rgba(0,0,0,0.15)] overflow-hidden flex flex-row bg-white"
+        class="mx-auto w-full max-w-5xl rounded-2xl md:rounded-3xl shadow-[0_10px_30px_rgba(0,0,0,0.15)] overflow-hidden flex flex-row items-stretch bg-white h-[230px] sm:h-[320px] md:h-auto md:min-h-[420px]"
       >
-        <div class="w-[60%] md:w-[60%] p-3 sm:p-6 md:p-8 flex flex-col text-white bg-black">
-          <h2 class="text-base sm:text-2xl md:text-3xl font-black text-white leading-white">
-            Talk to <span class="text-yellow-400">US</span>
+        <!-- LEFT - BLACK SIDE - SMALL ON PHONE -->
+        <div
+          class="w-[62%] flex flex-col text-white bg-black p-3 sm:p-6 md:p-8 overflow-hidden"
+        >
+          <h2
+            class="text-[15px] sm:text-2xl md:text-3xl font-black text-white leading-tight"
+          >
+            Talk to US
           </h2>
-          <p class="text-gray-300 mt-3">
-            No Long Story. Tell us what you want, we reply you fast and deliver.
+          <p
+            class="text-white mt-1 sm:mt-3 text-[10px] sm:text-sm md:text-base leading-snug"
+          >
+            No long story. Tell us what you want, we reply fast.
           </p>
 
-          <div class="mt-8 space-y-6">
+          <div
+            class="mt-2.5 sm:mt-6 md:mt-8 space-y-2 sm:space-y-5 md:space-y-6"
+          >
             <div>
-              <p class="text-yellow-400 font-medium text-sm">WHATSAPP / CALL</p>
-              <p class="font-bold mt-1">+234 803 319 7677</p>
+              <p class="text-white font-bold text-[9px] sm:text-sm">
+                WHATSAPP / CALL
+              </p>
+              <p class="font-bold mt-0.5 text-[11px] sm:text-base text-white">
+                +234 803 319 7677
+              </p>
               <a
                 href="https://wa.me/2348033197677"
-                class="inline-block mt-2 bg-yellow-400 text-black text-xs font-medium px-4 py-2 rounded-full"
-                >Chat Now 'n</a
+                class="inline-block mt-1 sm:mt-2 bg-yellow-400 text-black text-[9px] sm:text-xs font-bold px-2.5 py-1 sm:px-4 sm:py-2 rounded-full"
+                >Chat Now →</a
               >
             </div>
             <div>
-              <p class="text-white font-medium text-sm">EMAIL</p>
-              <p class="font-bold mt-1 text-white">midelplus@gmail.com</p>
+              <p class="text-white font-bold text-[9px] sm:text-sm">EMAIL</p>
+              <p
+                class="font-bold mt-0.5 break-words text-[10px] sm:text-base text-white"
+              >
+                midelplus@gmail.com
+              </p>
             </div>
             <div>
-              <p class="text-white font-medium text-sm">OPEN HOURS</p>
-              <p class="font-bold mt-1 text-white">Mon - Sat: 8am - 6pm</p>
+              <p class="text-white font-bold text-[9px] sm:text-sm">
+                OPEN HOURS
+              </p>
+              <p
+                class="font-bold mt-0.5 text-[10px] sm:text-base text-white leading-snug"
+              >
+                Mon - Sat: 8am - 8pm<br />Sun: WhatsApp Only
+              </p>
             </div>
           </div>
         </div>
 
-        <!-- LOGO -->
-         <div class="w-40% flex items-stretch justify-center bg-white overflow-hidden">
-         <img src="mdlogo.jpg.jpg" class="w-full h-full object-cover md:rounded-full md:scale-1.08 md:m-2" alt="Midelplus Logo">
+        <!-- RIGHT - WHITE SIDE - SMALL ON PHONE -->
+        <div
+          class="w-[38%] flex items-center justify-center bg-white overflow-hidden"
+        >
+          <img
+            src="mdlogo.jpg.jpg"
+            class="w-full h-full object-cover md:rounded-full md:scale-[1.08]"
+            alt="Midelplus Logo"
+          />
+        </div>
       </div>
 
-      
+      <!-- SMALL ADDRESS CARD -->
+      <div
+        id="address-card"
+        class="max-w-5xl mx-auto mt-5 bg-black via-zinc-900 to-yellow-600 rounded-3xl p-5 sm:p-6 shadow-md flex flex-col sm:flex-row sm:items-center justify-between gap-5 text-white"
+      >
+        <div>
+          <p class="text-white font-bold text-xs tracking-wide">
+            OUR OFFICE ADDRESS
+          </p>
+          <p
+            class="font-black text-base sm:text-xl leading-snug mt-1 text-white"
+          >
+            SF1, Anafara Plaza, Gwarimpa, Abuja, Nigeria
+          </p>
+          <p class="text-white text-sm mt-1">
+            Mon - Sat: 8am - 8pm • Sun: WhatsApp Only
+          </p>
+        </div>
+        <div class="flex flex-col sm:flex-row gap-3 shrink-0">
+          <a
+            href=""
+            target="_blank"
+            class="bg-yellow-400 text-black text-sm font-bold px-6 py-3.5 rounded-full text-center hover:bg-yellow-300 transition"
+            >Open in Maps</a
+          >
+          <a
+            href="tel:+2348033197677"
+            class="bg-white/10 text-white border border-white/20 text-sm font-bold px-6 py-3.5 rounded-full text-center hover:bg-white/20 transition"
+          >
+            Call Us</a
+          >
+        </div>
+      </div>
     </section>
+
+    <!-- FOOTER -->
+    <footer id="contact" class="bg-black text-white pt-12 pb-6 px-4 sm:px-6">
+      <div
+        class="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-8 text-center md:text-left"
+      >
+        <div>
+          <img
+            src="mdlogo.jpg.jpg"
+            class="w-32 h-16 rounded-full object-cover mx-auto md:mx-0"
+            alt="Midelplus Logo"
+          />
+          <p class="text-gray-400 mt-3 text-sm sm:text-base">
+            Branding, Designing &amp; Signages — We make your business look big.
+          </p>
+        </div>
+        <div>
+          <h3 class="font-black text-lg">Services</h3>
+          <p class="text-gray-300 mt-3 text-sm sm:text-base leading-relaxed">
+            Logo &amp; Branding<br />
+            Flyer &amp; Poster Design<br />
+            Shop Signboard &amp; Billboard<br />
+            Stickers &amp; Banners
+          </p>
+        </div>
+        <div>
+          <h3 class="font-black text-lg">Contact</h3>
+          <p
+            class="text-gray-300 mt-3 text-sm sm:text-base leading-relaxed break-words"
+          >
+            📱 +234 803 319 7677<br />
+            📧 midelplus@gmail.com<br />
+            📍 SF1, Anafara Plaza, Gwrimpa Abuja, Nigeria
+          </p>
+        </div>
+      </div>
+      <div
+        class="border-t border-gray-800 mt-10 pt-5 text-center text-xs sm:text-sm text-gray-400 font-bold"
+      >
+        © 2026 Midelplus - All Rights Reserved
+      </div>
+    </footer>
   </body>
 </html>
